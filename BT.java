@@ -98,16 +98,18 @@ public class BT<T> {
         }
     }
 
-public enum Order {
+
+}
+
+ enum Order {
     preOrder, 
     inOrder, 
     postOrder
 }
 
-public enum Relative {
+ enum Relative {
     Root, 
     Parent, 
     LeftChild, 
     RightChild
-}
 }
